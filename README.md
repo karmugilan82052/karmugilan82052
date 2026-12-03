@@ -1,121 +1,83 @@
-<!-- ========================================================= -->
-<!--                  KAR MUGILAN A S                          -->
-<!--             PREMIUM GITHUB PROFILE README                 -->
-<!--               DARK / ROSE PINK EDITION                    -->
-<!-- ========================================================= -->
+<!-- ====================================================== -->
+<!-- KAR MUGILAN A S | PREMIUM GITHUB PROFILE README        -->
+<!-- ====================================================== -->
 
-<!-- ===================== HERO BANNER ===================== -->
+<!-- RESPONSIVE LIGHT / DARK BANNER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn"/>
+  <img width="100%" alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn"/>
+</picture>
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="[YOUR_DARK_BANNER_URL]"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="[YOUR_LIGHT_BANNER_URL]"
-    />
-    <img
-      src="[YOUR_DARK_BANNER_URL]"
-      width="100%"
-      alt="Kar Mugilan A S - Developer Portfolio"
-    />
-  </picture>
-</p>
-
-<!-- ===================== INTRODUCTION ===================== -->
-
+<!-- INTRODUCTION -->
 <div align="center">
 
 # Hey there, I'm Kar Mugilan A S 👋
 
-### Full Stack Developer · MCA Student · Technology Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=MCA+Student+%7C+Full+Stack+Developer;AI+%26+Generative+AI+Enthusiast;Building+Intelligent+Web+Applications;SvelteKit+%7C+React+%7C+Python;Always+Learning+Something+New!" alt="Typing SVG"/>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Passionate+About+Software+Development;Exploring+Modern+Web+Technologies;Turning+Problems+Into+Solutions;Always+Learning+Something+New"
-  alt="Typing Animation"
-/>
+<p>
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-EF93C4?style=for-the-badge&logo=code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI-Enthusiast-FF69B4?style=for-the-badge&logo=probot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCA-2025--2027-F8BBD0?style=for-the-badge&logo=academia&logoColor=white"/>
+</p>
 
 <p>
   <a href="https://github.com/karmugilan82052">
-    <img src="https://komarev.com/ghpvc/?username=karmugilan82052&style=for-the-badge&color=EF93C4&label=PROFILE+VIEWS" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/karmugilan82052?tab=followers">
-    <img src="https://img.shields.io/github/followers/karmugilan82052?style=for-the-badge&logo=github&label=FOLLOWERS&color=F8BBD0&labelColor=161B22" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/karmugilan82052?label=Followers&style=for-the-badge&color=EF93C4&logo=github&logoColor=white"/>
   </a>
   <a href="https://github.com/karmugilan82052?tab=repositories">
-    <img src="https://img.shields.io/github/stars/karmugilan82052?style=for-the-badge&logo=github&label=STARS&color=FF69B4&labelColor=161B22" alt="Stars"/>
+    <img src="https://img.shields.io/github/stars/karmugilan82052?affiliations=OWNER&style=for-the-badge&color=F8BBD0&logo=github&logoColor=white&label=Stars"/>
   </a>
+  <img src="https://komarev.com/ghpvc/?username=karmugilan82052&label=Profile%20Views&color=FF69B4&style=for-the-badge"/>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/FOCUS-Software%20Development-EF93C4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LEARNING-Full%20Stack%20Development-F8BBD0?style=flat-square"/>
-  <img src="https://img.shields.io/badge/BASED%20IN-India-FF69B4?style=flat-square"/>
-</p>
-
-<br/>
-
-*"Great software is built through curiosity, creativity and consistency."*
+📍 India | 🎓 MCA Student | 💻 Developer
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
+<!-- ABOUT ME -->
+<h2 align="center">💗 About Me</h2>
 
-<div align="center">
-
-## ✦ About Me
-
-<sub>A little introduction to who I am and what I build.</sub>
-
-</div>
-
-<table width="100%" border="0">
+<table>
 <tr>
 <td width="65%" valign="middle">
 
-### Hi, I'm Kar Mugilan! 
+### Hello, World! 🌸
 
-I'm a motivated **Master of Computer Applications (MCA) student** at Sona College of Technology, with a strong foundation in Python, Java, SQL and full-stack development.
+I'm **Kar Mugilan A S**, an MCA student at **Sona College of Technology**, passionate about software development, full-stack engineering and Artificial Intelligence.
 
-I enjoy exploring new technologies, developing practical applications and transforming real-world problems into meaningful software solutions.
+I enjoy transforming innovative ideas into practical applications and exploring modern technologies.
 
-- 🎓 MCA Student — 2025–2027
-- 🏫 Sona College of Technology, Salem
-- 💻 Programming with Python and Java
-- 🌐 Interested in modern web development
-- ⚙️ Exploring React.js and Node.js
-- 🗄️ Working with MySQL and SQLite
-- 🚀 Building practical software applications
-- 🤝 Open to collaboration and opportunities
+- 🎓 Pursuing Master of Computer Applications (2025–2027).
+- 💻 Interested in Full Stack Web Development.
+- 🤖 Exploring Artificial Intelligence and Generative AI.
+- 🚀 Experienced with React, SvelteKit, Python and Node.js.
+- ☁️ Interested in AWS and Cloud-Based Applications.
+- 🗄️ Working with Firebase, MySQL and MongoDB.
+- 🌱 Continuously learning and improving my development skills.
+- 🎯 Aspiring Software Developer.
 
-**Currently interested in**
-
-Software Development · Web Development · Data Science
+**Current Focus:** Building intelligent, scalable and user-friendly applications.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img
-  src="[YOUR_DEVELOPER_GIF_URL]"
-  width="100%"
-  alt="Developer Illustration"
-/>
+<img src="https://github.com/karmugilan82052.png" width="210" alt="Kar Mugilan GitHub Profile"/>
 
 <br/><br/>
 
 **KAR MUGILAN A S**
 
-<sub>Developer | Learner | Creator</sub>
+<em>Build • Learn • Innovate</em>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/karmugilan82052">
-  <img src="https://img.shields.io/badge/GitHub-Profile-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -124,439 +86,251 @@ Software Development · Web Development · Data Science
 
 ---
 
-<!-- ===================== EDUCATION ===================== -->
+<!-- EDUCATION -->
+<h2 align="center">🎓 Education</h2>
 
 <div align="center">
 
-## ✦ Education
-
-<sub>My academic journey and qualifications.</sub>
+| Qualification | Institution | Year | Score |
+|:---|:---|:---:|:---:|
+| Master of Computer Applications | Sona College of Technology | 2025–2027 | 8.1 GPA |
+| Bachelor of Computer Science | Sona College of Arts and Science | 2022–2025 | 8.17 CGPA |
+| Higher Secondary (HSC) | Mahendra Matriculation Higher Secondary School | 2021–2022 | 71% |
+| SSLC | Mahendra Matriculation Higher Secondary School | 2019–2020 | 80% |
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="75%">
-
-**Master of Computer Applications (MCA)**
-
-Sona College of Technology
-
-<sub>2025 – 2027</sub>
-
-</td>
-<td align="center">
-
-### 8.1
-
-<sub>GPA</sub>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-**Bachelor of Computer Science**
-
-Sona College of Arts and Science
-
-<sub>2022 – 2025</sub>
-
-</td>
-<td align="center">
-
-### 8.17
-
-<sub>CGPA</sub>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-**Higher Secondary Certificate (HSC)**
-
-Mahendra Matric Higher Secondary School
-
-<sub>2021 – 2022</sub>
-
-</td>
-<td align="center">
-
-### 71%
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-**Secondary School Leaving Certificate (SSLC)**
-
-Mahendra Matric Higher Secondary School
-
-<sub>2019 – 2020</sub>
-
-</td>
-<td align="center">
-
-### 80%
-
-</td>
-</tr>
-</table>
-
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+<!-- TECH STACK -->
+<h2 align="center">🛠️ Tech Stack & Technologies</h2>
 
 <div align="center">
-
-## ✦ Tech Stack & Technologies
-
-<sub>Technologies and tools I use to bring ideas to life.</sub>
-
-<br/><br/>
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python Java"/>
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=light"/>
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,svelte,tailwind,vite&theme=light"/>
 
-<br/><br/>
+### Backend Development
 
-### Frameworks & Backend
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=light"/>
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,flask&theme=dark" alt="React Node Flask"/>
+### Databases
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=light"/>
 
-### Database Technologies
+### Cloud & AI
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL"/>
+<img src="https://skillicons.dev/icons?i=aws,firebase&theme=light"/>
 
 <br/>
 
-<sub>MySQL · SQLite</sub>
+<img src="https://img.shields.io/badge/Google%20Gemini-AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=light"/>
+
+</div>
+
+---
+
+<!-- INTERNSHIP -->
+<h2 align="center">💼 Internship Experience</h2>
+
+<div align="center">
+
+### Web Development Intern
+**Logan Soft Tech**
+
+- Worked on front-end development using HTML, CSS and JavaScript.
+- Gained hands-on experience building responsive web pages.
+- Developed practical knowledge of web development.
+
+</div>
+
+---
+
+<!-- PROJECTS -->
+<h2 align="center">🚀 My Projects</h2>
+
+<div align="center">
+
+### 01. CareerReady AI
+**AI-Powered Student Career & Placement Readiness Platform**
+
+<img src="https://img.shields.io/badge/AI%20%7C%20Full%20Stack-EF93C4?style=for-the-badge"/>
+
+**Technologies:**
+SvelteKit 2 • Svelte 5 • JavaScript • Google Gemini AI • Firebase • Firestore • Tailwind CSS • Chart.js
+
+- Built an AI-powered platform that evaluates placement readiness through resume analysis, skill-gap identification, AI-generated career roadmaps and interactive mock interviews.
+- Integrated Google Gemini AI for intelligent assessments and Firebase for authentication, data management and storage.
+
+---
+
+### 02. Patient E-Portal
+**Serverless Medical Consultation Platform**
+
+<img src="https://img.shields.io/badge/Cloud%20Computing-FF69B4?style=for-the-badge"/>
+
+**Technologies:**
+React 19 • Vite • Node.js • Express.js • AWS Lambda • DynamoDB • AWS SES • JWT • bcryptjs
+
+- Developed a full-stack platform connecting patients, doctors and administrators.
+- Implemented role-based authentication, consultation requests, appointment scheduling, health profiles, notifications and downloadable consultation reports.
+- Designed a serverless backend architecture to support scalable healthcare management.
+
+---
+
+### 03. Smart Agricultural Waste Marketplace System
+
+<img src="https://img.shields.io/badge/Full%20Stack%20%7C%20Marketplace-F8BBD0?style=for-the-badge"/>
+
+**Technologies:**
+React • Vite • Node.js • Express.js • MongoDB • JWT • Tailwind CSS • Leaflet • Chart.js
+
+- Developed an AI-powered marketplace connecting farmers and waste sellers with industrial buyers, recyclers and processing industries.
+- Implemented waste classification, smart buyer recommendations, listing management, order tracking, checkout simulation, geographical mapping and sustainability analytics.
+
+---
+
+### 04. Mobile Shopping System
+
+<img src="https://img.shields.io/badge/E--Commerce-FF69B4?style=for-the-badge"/>
+
+**Technologies:**
+SvelteKit • Svelte • JavaScript • Vite • Tailwind CSS
+
+- Developed a web-based mobile shopping application with separate customer and administrator interfaces.
+- Customers can browse products, manage carts and place orders.
+- Administrators handle product, inventory and order management.
+
+---
+
+### 05. Online Boutique Shop
+
+<img src="https://img.shields.io/badge/Web%20Development-EF93C4?style=for-the-badge"/>
+
+**Technologies:**
+React.js • JavaScript • Vite • Tailwind CSS
+
+- Built a responsive online boutique shopping interface.
+- Designed an organized, user-friendly layout for a convenient customer experience.
+
+---
+
+### 06. Smart Healthcare Consultation System Using Cloud Computing
+
+<img src="https://img.shields.io/badge/Cloud%20Based%20Application-F8BBD0?style=for-the-badge"/>
+
+**Technologies:**
+Python • Flask • HTML • CSS • JavaScript • MySQL • AWS/Azure Cloud
+
+- Built a cloud-hosted healthcare platform for remote doctor consultations.
+- Implemented secure, scalable storage of patient medical records.
+
+---
+
+### 07. College Enquiry Chatbot
+
+<img src="https://img.shields.io/badge/Python%20%7C%20Flask-FF69B4?style=for-the-badge"/>
+
+**Technologies:**
+Python • Flask • HTML • CSS • JavaScript • Anaconda
+
+- Developed a College Enquiry Chatbot using Python and Flask.
+- Created an interactive GUI using HTML, CSS and JavaScript.
+- Enabled real-time user interaction and automated handling of college enquiries.
+
+</div>
+
+---
+
+<!-- CERTIFICATIONS -->
+<h2 align="center">🏆 Certifications</h2>
+
+<div align="center">
+
+| Certification | Platform |
+|:---|:---|
+| Introduction to Cyber Security | Infosys Springboard |
+| Security Standards and Regulations | Infosys Springboard |
+
+</div>
+
+---
+
+<!-- CORE STRENGTHS -->
+<h2 align="center">🌟 Strengths & Interests</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Problem%20Solving-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Time%20Management-EF93C4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Adaptability-F8BBD0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Quick%20Learner-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Communication-EF93C4?style=for-the-badge"/>
 
 <br/><br/>
 
-### Development Tools
+**Areas of Interest**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
+Software Development • Web Development • Data Science • Artificial Intelligence
+
+</div>
+
+---
+
+<!-- GITHUB ANALYTICS -->
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=karmugilan82052&show_icons=true&count_private=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karmugilan82052&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
 
 <br/><br/>
 
-### Cloud Technologies
-
-<img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" alt="AWS Azure"/>
-
-</div>
-
----
-
-<!-- ===================== CORE COMPETENCIES ===================== -->
-
-<div align="center">
-
-## ✦ Core Competencies
-
-</div>
-
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-
-**Problem Solving**
-
-<sub>Analytical thinking and logical problem-solving.</sub>
-
-</td>
-<td align="center" width="33%">
-
-**Development**
-
-<sub>Building practical web applications.</sub>
-
-</td>
-<td align="center" width="33%">
-
-**Adaptability**
-
-<sub>Learning and adapting to technologies.</sub>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Object_Oriented_Programming-F8BBD0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Database_Management-FF69B4?style=flat-square"/>
-
-</div>
-
----
-
-<!-- ===================== EXPERIENCE ===================== -->
-
-<div align="center">
-
-## ✦ Internship Experience
-
-</div>
-
-<table width="100%">
-<tr>
-<td>
-
-### LOGAN SOFT TECH
-
-**Web Development Intern**
-
-- Worked on frontend development using HTML, CSS and JavaScript.
-- Gained hands-on experience in building responsive web pages.
-- Improved practical knowledge of frontend development.
-- Applied web development concepts to practical tasks.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ===================== PROJECTS ===================== -->
-
-<div align="center">
-
-## ✦ Featured Projects
-
-<sub>Selected projects showcasing my development experience.</sub>
-
-</div>
-
-<table width="100%" border="0">
-<tr>
-<td>
-
-### 01. College Enquiry Chatbot
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-EF93C4?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-F8BBD0?style=flat-square&logo=css3&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JavaScript-FF69B4?style=flat-square&logo=javascript&logoColor=white"/>
-</p>
-
-**Overview**
-
-Developed a College Enquiry Chatbot using Python and Flask with an interactive graphical user interface built using HTML, CSS and JavaScript.
-
-**Key Features**
-
-- Interactive chatbot interface.
-- Real-time user interaction.
-- Automated query handling.
-- Web-based graphical user interface.
-
-**Technology Stack:** Python, Flask, HTML, CSS and JavaScript.
-
-<p>
-  <a href="https://github.com/karmugilan82052/[COLLEGE_CHATBOT_REPOSITORY]">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-### 02. Smart Healthcare Consultation System Using Cloud Computing
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloud-AWS%20%2F%20Azure-FF69B4?style=flat-square"/>
-</p>
-
-**Overview**
-
-Built a cloud-hosted healthcare platform for remote doctor consultations and secure, scalable storage of patient medical records.
-
-**Key Features**
-
-- Remote doctor consultation platform.
-- Cloud-hosted healthcare application.
-- Patient medical record storage.
-- Secure and scalable data management.
-
-**Technology Stack:** Python, Flask, HTML, CSS, JavaScript, MySQL and AWS/Azure Cloud.
-
-<p>
-  <a href="https://github.com/karmugilan82052/[HEALTHCARE_PROJECT_REPOSITORY]">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ===================== CERTIFICATIONS ===================== -->
-
-<div align="center">
-
-## ✦ Certifications
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="10%" align="center">
-
-<img src="https://img.shields.io/badge/01-EF93C4?style=flat-square"/>
-
-</td>
-<td>
-
-**Introduction to Cyber Security**
-
-<sub>Infosys Springboard</sub>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-
-<img src="https://img.shields.io/badge/02-FF69B4?style=flat-square"/>
-
-</td>
-<td>
-
-**Security Standards and Regulations**
-
-<sub>Infosys Springboard</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ===================== GITHUB ANALYTICS ===================== -->
-
-<div align="center">
-
-## ✦ GitHub Analytics
-
-<sub>A snapshot of my GitHub development activity.</sub>
+<img width="80%" src="https://streak-stats.demolab.com?user=karmugilan82052&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=FF69B4&sideLabels=F8BBD0&dates=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=karmugilan82052&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github"
-  alt="GitHub Statistics"
-/>
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=karmugilan82052&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0"
-  alt="Most Used Languages"
-/>
-
-<br/><br/>
-
-### Contribution Streak
-
-<img
-  width="75%"
-  src="https://streak-stats.demolab.com?user=karmugilan82052&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4"
-  alt="GitHub Contribution Streak"
-/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karmugilan82052&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-<!-- ===================== ACTIVITY GRAPH ===================== -->
+<!-- CONTRIBUTION SNAKE -->
+<h2 align="center">🐍 Contribution Journey</h2>
 
 <div align="center">
 
-## ✦ Contribution Activity
-
-<sub>Every commit represents another step in my development journey.</sub>
-
-<br/><br/>
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=karmugilan82052&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=Contribution%20Activity"
-  width="100%"
-  alt="GitHub Contribution Activity Graph"
-/>
-
-</div>
-
----
-
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
-
-<div align="center">
-
-## ✦ Contribution Snake
-
-<sub>My contributions, brought to life through a little animation.</sub>
-
-<br/><br/>
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/karmugilan82052/karmugilan82052/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/karmugilan82052/karmugilan82052/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/karmugilan82052/karmugilan82052/output/github-contribution-grid-snake.svg"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
-</picture>
+<img src="https://raw.githubusercontent.com/karmugilan82052/karmugilan82052/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%"/>
 
 </div>
 
 <!--
-=========================================================
-             CONTRIBUTION SNAKE - GITHUB ACTION
-=========================================================
+GITHUB ACTION SETUP
 
-Create this file in your profile repository:
-
+Create:
 .github/workflows/snake.yml
 
-Paste the following workflow:
+Add:
 
 name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -567,15 +341,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Contribution Snake
+      - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: karmugilan82052
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Deploy Contribution Snake
+      - name: Deploy to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
@@ -583,100 +357,82 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-SETUP:
-
-1. Create a repository named karmugilan82052.
-2. Create .github/workflows/snake.yml.
-3. Open Settings -> Actions -> General.
-4. Enable Read and write permissions.
-5. Open the Actions tab.
-6. Run Generate Contribution Snake manually.
-7. Verify the output branch is created.
-8. Refresh your profile README.
-
-=========================================================
+After setup:
+1. Push the workflow to your main branch.
+2. Open GitHub Actions.
+3. Run Generate Contribution Snake.
+4. Verify that the output branch is created.
 -->
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
+<!-- CONNECT -->
+<h2 align="center">🌐 Let's Connect</h2>
 
 <div align="center">
 
-## ✦ Let's Connect
+<a href="https://github.com/karmugilan82052">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<sub>Interested in connecting, collaborating or discussing technology?</sub>
-
-<br/><br/>
+<a href="mailto:karmugilan82052@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EF93C4?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 <a href="[YOUR_LINKEDIN_PROFILE_URL]">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
-</a>
-<a href="https://instagram.com/[YOUR_INSTAGRAM_USERNAME]">
-  <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<br/><br/>
+<a href="https://x.com/[YOUR_X_USERNAME]">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/[YOUR_INSTAGRAM_USERNAME]">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
 <a href="https://tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
 </a>
+
 <a href="https://youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-<a href="mailto:karmugilan82052@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br/><br/>
-
-**Email**
-
-<a href="mailto:karmugilan82052@gmail.com">
-  karmugilan82052@gmail.com
-</a>
-
-<br/><br/>
-
-**GitHub**
-
-<a href="https://github.com/karmugilan82052">
-  github.com/karmugilan82052
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ===================== FOOTER ===================== -->
+<!-- SUPPORT -->
+<h2 align="center">💖 Support My Work</h2>
 
+<div align="center">
+
+If you like my projects and repositories, consider giving them a ⭐.
+
+Your support motivates me to keep learning, developing and sharing!
+
+<a href="https://github.com/karmugilan82052?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<!-- FOOTER -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=28&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn"
-    width="100%"
-    alt="Rose Pink Waving Footer"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=26&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Footer"/>
 </p>
 
 <div align="center">
 
-### Kar Mugilan A S
+### ✨ Code. Create. Innovate. Repeat. ✨
 
-<sub>Building skills. Creating solutions. Growing every day.</sub>
+**Made with 💗 by Kar Mugilan A S**
 
-<br/>
-
-<img src="https://img.shields.io/badge/BUILD-CREATE-INNOVATE-EF93C4?style=for-the-badge"/>
-
-<br/><br/>
-
-<sub>© 2026 Kar Mugilan A S · Crafted with passion and code.</sub>
+⭐ From [karmugilan82052](https://github.com/karmugilan82052)
 
 </div>
 
-<!-- ========================================================= -->
-<!--                    END OF README                          -->
-<!-- ========================================================= -->
+<!-- ================= END OF README ================= -->
